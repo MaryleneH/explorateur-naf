@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T06:47:18Z",
+  "generated_at": "2026-12-21T06:38:45Z",
   "summary": {
     "total": 15,
-    "AVAILABLE": 11,
-    "WARNING": 0,
+    "AVAILABLE": 10,
+    "WARNING": 1,
     "ACCESS_SPECIFIC": 4,
     "UNAVAILABLE": 0,
     "MANUAL": 0
@@ -14,105 +14,105 @@
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.89
+      "response_time": 0.78
     },
     {
       "source_id": "sirene_api",
       "status": "ACCESS_SPECIFIC",
       "message": "accès sous conditions (compte, clé ou droits statistiques)",
       "http_status": 200,
-      "response_time": 0.37
+      "response_time": 0.67
     },
     {
       "source_id": "sirene_geo",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.57
+      "response_time": 0.67
     },
     {
       "source_id": "sirus",
       "status": "ACCESS_SPECIFIC",
       "message": "accès sous conditions (compte, clé ou droits statistiques)",
       "http_status": 200,
-      "response_time": 0.55
+      "response_time": 0.74
     },
     {
       "source_id": "side",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.53
+      "response_time": 0.76
     },
     {
       "source_id": "side_stocks",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.58
+      "response_time": 0.81
     },
     {
       "source_id": "boamp",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 1.55
+      "response_time": 2.01
     },
     {
       "source_id": "decp",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 1.2
+      "response_time": 1.34
     },
     {
       "source_id": "bodacc",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 1.16
+      "response_time": 1.89
     },
     {
       "source_id": "douanes",
-      "status": "AVAILABLE",
-      "message": "le point d'entrée répond normalement",
-      "http_status": 200,
-      "response_time": 0.58
+      "status": "WARNING",
+      "message": "réseau indisponible (URLError: <urlopen error timed out>)",
+      "http_status": "",
+      "response_time": 126.15
     },
     {
       "source_id": "inpi_brevets",
       "status": "ACCESS_SPECIFIC",
       "message": "accès sous conditions (compte, clé ou droits statistiques) ; HTTP 403 : protection anti-bot probable, à vérifier manuellement",
       "http_status": 403,
-      "response_time": 0.32
+      "response_time": 0.15
     },
     {
       "source_id": "rne",
       "status": "ACCESS_SPECIFIC",
       "message": "accès sous conditions (compte, clé ou droits statistiques)",
       "http_status": 200,
-      "response_time": 0.78
+      "response_time": 0.57
     },
     {
       "source_id": "refd",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.99
+      "response_time": 1.22
     },
     {
       "source_id": "edis",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.69
+      "response_time": 0.71
     },
     {
       "source_id": "naf_correspondance",
       "status": "AVAILABLE",
       "message": "le point d'entrée répond normalement",
       "http_status": 200,
-      "response_time": 0.54
+      "response_time": 0.75
     }
   ]
 }
